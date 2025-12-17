@@ -1,0 +1,465 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+	font-size: 3vh;
+}
+
+body{
+    background-color: #222;
+    min-width: 768px;
+	max-width: 1366px;
+    margin: 0 auto;
+    overflow-x: hidden;
+}
+@font-face {
+    font-family:Sport ;
+    src: url("../polices/Sport.ttf");
+}
+
+@font-face {
+    font-family: Jumps;
+    src: url("../polices/Jumps Winter.ttf");
+}
+
+/*En-Tête*/
+header{
+    height: 150px;
+    background-color:rgb(7, 108, 209);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+nav {
+    height: 50px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+nav ul{
+    display: flex;
+    justify-content: space-around;  
+    align-items: center;
+    width: 70%;                    
+    list-style: none;
+
+}
+
+nav a li{
+    display: inline-block;
+    color:rgb(222, 129, 15);
+    font-family: Jumps;
+    transition-property: color;
+    transition: color 0.3s, transform 0.3s;
+}
+
+nav a li:hover{
+    color: black;
+    transform: scale(1.2);
+}
+
+.titre {
+    position: absolute;
+    left: 80px;
+    top: 100px;
+    font-family:Sport ;
+    font-size: 35px;
+    color: black;
+    margin: 0 auto;
+}
+
+.logo{
+    position: absolute;
+    left: 140px;
+    top: 5px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+
+/*Accueil*/
+#Accueil{
+    width: 100%;
+    height: 100vh;     
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    background-color: gainsboro;
+    position: relative;
+}
+
+.img-accueil{
+    width: 700px;  
+    height: 700px; 
+    background-image: url("../images/texture-ballon.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    border: 10px solid black;
+    margin: 0 auto;
+}
+
+#Accueil ol{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+}
+
+#Accueil li{
+    
+    font-size: clamp(10px, 3vw, 20px);/*Source:W3school-Sert a définir une valeur qui s'ajustera automatiquement*/
+    color: rgb(236, 230, 230);
+    line-height: 1.2;
+    font-family: Jumps;
+    padding-top: 35px;
+    padding-bottom: 20px;
+    padding-left: 10px;
+    margin-top: 15px;
+}
+
+/*Inscription*/
+#Inscription {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+    background: linear-gradient(135deg, #1479cc, #000);
+}
+
+#Inscription h2 {
+    align-self: flex-start;
+    color: #f97316;
+    font-family: Jumps;
+    font-size: 34px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 0;
+}
+
+form {
+    width: 60%;
+    max-width: 800px;
+    background-color: #111;
+    border: 4px solid #f97316;
+    border-radius: 15px;
+    padding: 25px;
+    margin-right: 40px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.7);
+}
+
+
+
+fieldset {
+    width: 45%;
+    border: 2px solid #f97316;
+
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+legend {
+    color: #f97316;
+    font-weight: bold;
+    padding: 0 5px;
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+fieldset:nth-child(3),fieldset:nth-child(4) {
+    width: 100%;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: white;
+}
+
+input, textarea {
+    background-color: #222;
+    border: 2px solid #f97316;
+    border-radius: 8px;
+    padding: 5px;
+    color: white;
+}
+
+input::placeholder,textarea::placeholder {
+    color: #bbb;
+}
+
+input[type="radio"] {
+    margin-top: 10px;
+}
+
+/*Tableau*/
+#Tableau {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fdd835, #ff7043); 
+    margin: 0 auto;
+    padding-bottom: 50px;
+}
+
+#Tableau h2 {
+    position: relative;
+    left: 50px;
+    top: 40px;
+    color: #d32f2f; 
+    font-family: Jumps, sans-serif;
+    font-size: 34px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 0;
+}
+
+table {
+    border-collapse: collapse;
+    width: 80%;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.titre-tableau {
+    background: linear-gradient(90deg, #f9a825, #b76e0f); 
+    color: white;
+    padding: 10px;
+    font-size: 1.2em;
+    text-align: center;
+    font-weight: bold;
+}
+
+thead th {
+    font-family: sans-serif;
+    font-size: 1em;
+    color: #ffffff;
+    background-color: #42a5f5;
+    text-align: center;
+    padding: 8px;
+    border: 2px solid black
+}
+
+p {
+    font-family: sans-serif;
+    font-size: 1em;
+    color: #1479cc; 
+    text-align: center;
+    padding: 8px;
+}
+
+tbody th {
+    font-family:  sans-serif;
+    font-size: 1em;
+    color: #ffffff;
+    background-color: #cc3f3f;
+    padding: 8px;
+    text-align: center;
+    border: 2px solid black;
+}
+
+tbody tr:nth-child(1) td { background-color: #81c78433; } /* Celtics */
+tbody tr:nth-child(2) td { background-color: #ffb74d33; } /* Lakers */
+tbody tr:nth-child(3) td { background-color: #64b5f633; } /* Warriors */
+tbody tr:nth-child(4) td { background-color: #e5737333; } /* Bulls */
+tbody tr:nth-child(5) td { background-color: #90a4ae33; } /* Spurs */
+
+tbody tr td {
+    font-family:  sans-serif;
+    padding: 8px;
+    text-align: center;
+}
+
+td, th {
+    border: 2px solid black;
+    font-size: 0.8em;
+}
+
+.pied {
+    font-family: sans-serif;
+    color: #f57c00; 
+    background-color: #ffffff;
+    text-align: center;
+    font-style: italic;
+    font-size: 0.8em;
+    padding: 10px;
+}
+/*Articles*/
+#Articles{
+    width: 100%;
+    height: 100vh;
+    padding: 5px;
+    background-color: gainsboro;
+}
+
+#Articles h2 {
+    font-family: Jumps;
+    text-align: center;
+    font-size: 1.45em;
+    margin-bottom: 10px;
+    color: #07a51f;
+}
+
+#Articles h3 {
+    font-family: bold;
+    text-align: center;
+    font-size: 0.65em;
+    margin-bottom: 8px;
+    color: #07a51f;
+}
+
+#Articles h3:nth-child(2) {
+    font-family: bold;
+    text-align: center;
+    font-size: 0.65em;
+    margin-bottom: 3px;
+    color: #07a51f;
+}
+
+#Articles > div {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 3px;
+    background-color: #fff8e1;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 5px;
+    transition-property: background-color;
+    transition: transform 0.2s;
+}
+
+#Articles > div:hover {
+    background-color: #e1d19c;
+    transform: scale(1.02);
+}
+
+#Articles img.Jordan,
+#Articles img.Kobe,
+#Articles img.Vince,
+#Articles img.Allen,
+#Articles img.Curry {
+    width: 100px; 
+    height: 110px;
+    object-fit: cover;
+    margin-right: 2px;
+    border-radius: 10px;
+    border: 3px solid #ffb74d;
+}
+
+#Articles p.MJ,
+#Articles p.KB,
+#Articles p.VC,
+#Articles p.AI,
+#Articles p.SC {
+    margin: 0 auto;
+    color: #333;
+    line-height: 1.4;
+    font-size: 0.9em;
+}
+
+#Articles p.MJ b,
+#Articles p.KB b,
+#Articles p.VC b,
+#Articles p.AI b,
+#Articles p.SC b {
+    font-weight: bold;
+    color: #07a51f;
+    font-size: 1em;
+}
+
+
+/*Galerie*/
+#Galerie{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(180deg,  #deb887,#aee1f9);
+    padding: 20px;
+    display: flex;           
+    justify-content: space-around; 
+    align-items: center;   
+}
+
+#Galerie h2{
+    width: 100%;
+    position: relative;
+    top: -300px;
+    margin-bottom: 20px;
+    font-size: 2em;
+    font-family: Jumps;
+}
+
+#Galerie > div{
+    display: flex;
+    flex-direction: column;  
+    align-items: center;
+    justify-content: space-around; 
+    height: 100%;        
+}
+
+#Galerie img{
+    width: 140px;
+    height: 190px;
+    border-radius: 10px;
+    border: 3px solid black;
+    background-color: white;
+}
+
+#Galerie > div img:nth-child(2){
+    width: 6px;
+    height: 50px;
+    background-color: black;
+}
+
+#Galerie > div img:first-child:hover {
+    transform: scale(1.1);
+    transition: transform 0.2s;
+}
+
+#Galerie > div img:last-child{
+    transform: scale(1.1);
+}
+
+#Galerie > div img:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s;
+}
+
+#Galerie > div img:hover + p {
+    color: rgb(176, 176, 45); 
+    transition: color 0.3s;
+}
+
+#Galerie p{
+    position: relative;
+    bottom: 30px;
+    color: black;
+}
+
+#Galerie h3{
+    position: relative;
+    left: -200px;
+    top: -200px;
+    color: black; 
+    font-family: bold;
+    font-size: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;       
+}
